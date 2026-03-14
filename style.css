@@ -1,0 +1,128 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+   background-image: url(images/BG.jpg); 
+   /* background-position: center; */
+   background-size: cover;
+   background-repeat: no-repeat;
+   height: 800px;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.links{
+    margin-left:500px;
+    margin-bottom: 20px;
+}
+.links a{
+    color: white;
+    text-decoration:none ;
+    margin-left: 20px;
+    text-transform: capitalize;
+    font-family: sans-serif;
+    transition: 1s;
+}
+.links a:hover{
+    color: orangered;
+}
+.icons{
+    margin-right: 120px;
+}
+.icons i{
+    color: white;
+    margin-left: 20px;
+    transition: 1s;
+}
+.icons i:hover{
+   color: orangered;
+}
+.main{
+    margin-top: 100px;
+    margin-left: 160px;
+}
+.paragraph{
+    color: white;
+    text-transform: capitalize;
+    font-size: 20px;
+    font-family: sans-serif;
+    
+}
+.title{
+    color: white;
+    text-transform: capitalize;
+    font-size: 20px;
+    font-family: sans-serif;
+    margin: 20px 0px;
+}
+.lorem{
+    color: white;
+    text-transform: capitalize;
+    font-size: 20px;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+}
+.btn1{
+    padding: 10px 25px;
+    border-radius: 15px;
+    border: none;
+    text-transform: uppercase;
+    background-color: orangered;
+    color: white;
+    transition: 1s;
+}
+.btn1:hover{
+    
+    background-color: white;
+    color: orangered;
+}
+.btn2{
+    padding: 10px 25px;
+    border-radius: 15px;
+    border: none;
+    text-transform: uppercase;
+    background-color: white;
+    color: orangered;
+    transition: 1s;
+}
+.btn2:hover{
+    
+    background-color: orangered;
+    color: white;
+}
+/* .fa-bars.menu-icon{
+    display: none;
+} */
+i.menu-icon{
+    display: none;
+    cursor: pointer;
+}
+        /* /////////////responsive */
+@media only screen and (max-width:900px){
+    .links{
+    position: absolute;
+    top: 90px;
+    right: 0;
+    width: 100%;
+    background-color: gray;
+    overflow: hidden;
+    transition: 1s;
+}
+.links a{
+   display: block;
+   margin-left: 800px;
+   margin-top: 10px;
+    margin-bottom: 10px;
+}
+i.menu-icon{
+    display:block ;
+    cursor: pointer;
+}
+}

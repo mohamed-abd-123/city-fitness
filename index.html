@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="images/BG.jpg" type="image/x-icon">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="header">
+      <img src="images/logo.png" alt="" width="100px" />
+      <div class="links" id="menuitems">
+        <a href="">home</a>
+        <a href="">about</a>
+        <a href="">pages</a>
+        <a href="">programmes</a>
+        <a href="">blog</a>
+        <a href="">contact</a>
+      </div>
+      <div class="icons">
+        <i class="fa-brands fa-facebook" title="facebook"></i>
+        <i class="fa-brands fa-twitter" title="twitter"></i>
+        <i class="fa-brands fa-instagram" title="instagram"></i>
+        <i class="fa-solid fa-bars menu-icon" onclick="menutoggle()"></i>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="paragraph">
+        <p>you ultimate Fitness destination</p>
+      </div>
+      <div class="title">
+        <h1>unlock your full</h1>
+        <h1>pontential acheive</h1>
+        <h1>your goals</h1>
+        </div>
+        <div class="lorem">
+         <p> Lorem ipsum dolor sit amet consectetur adipisicing </p>
+         <p> nisi aliquam harum. Saepe, in deleniti iste placeat </p>
+          <p>esse tenetur minus ipsum iusto consectetur rerum </p>
+         <p>reprehenderit perferendis!  </p>
+      </div>
+      <div class="buttons">
+        <button class="btn1">get started</button>
+        <button class="btn2">see programs</button>
+      </div>
+    </div>
+    <script>
+      var menuitems=document.getElementById("menuitems")
+      menuitems.style.maxHeight="0px"
+      function menutoggle(){
+        if(menuitems.style.maxHeight=="0px"){
+            menuitems.style.maxHeight="250px"
+        }else{
+          menuitems.style.maxHeight="0px"
+        }
+      
+      }
+    </script>
+  </body>
+</html>
